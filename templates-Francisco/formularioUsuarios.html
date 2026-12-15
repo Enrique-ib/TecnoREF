@@ -81,4 +81,18 @@
     }
   </style>
 </head>
-  
+<body>
+  <div class="container">
+    <h2>Registro de Visitantes</h2>
+
+    <!-- Bloque Jinja2 para la despliegue dinámico de notificaciones -->
+    {% if mensaje%}
+      <div class="alert {% if error %}alert-error{% else %}alert-success{% endif %}"
+        >
+          {{ mensaje }}
+      </div>
+    {% endif %}
+
+    <!-- Formulario conmétodo POST hacia la ruta / guardar -->
+    <form action
+</body>
